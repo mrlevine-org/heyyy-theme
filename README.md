@@ -1,3 +1,11 @@
+# heyyy's theme
+
+This is [heyyy](https://heyyy.website)'s theme: a fork of [PaperMod](https://github.com/adityatelange/hugo-PaperMod) by adityatelange, under the same MIT license (see LICENSE). heyyy sites import it as the Hugo module `heyyy.website/theme`, vendored into each site. heyyy merges PaperMod's updates into this fork; each merge must build and pass a WCAG 2.1 AA check before it becomes a new version.
+
+PaperMod's own README follows.
+
+---
+
 # Hugo PaperMod
 
 **A fast, clean, and responsive theme for [Hugo](https://gohugo.io/).**

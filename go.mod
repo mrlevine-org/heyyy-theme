@@ -1,3 +1,3 @@
-module github.com/adityatelange/hugo-PaperMod
+module heyyy.website/theme
 
 go 1.16
